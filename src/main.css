@@ -1,0 +1,9 @@
+@media print {
+  body *:not(:where(#app, table, table *)) {
+    display: none;
+  }
+
+  body {
+    margin: 0;
+  }
+}
